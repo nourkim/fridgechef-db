@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "recipes": [
     {
       "id": "garlic-lemon-chicken-rice",
@@ -31,7 +31,13 @@
         "Add chopped onion and minced garlic; saute for 2 minutes until fragrant.",
         "Stir in 1 cup uncooked rice and 2 cups water or broth. Bring to a boil, reduce heat to low, cover, and simmer 18 minutes.",
         "Finish with fresh lemon juice and zest before serving."
-      ]
+      ],
+      "nutrition": {
+        "calories": 440,
+        "protein": "34g",
+        "carbs": "45g",
+        "fat": "13g"
+      }
     },
     {
       "id": "crispy-potato-egg-hash",
@@ -61,7 +67,13 @@
         "Heat 2 tablespoons oil in a skillet over medium heat. Cook potatoes for 12 minutes, tossing occasionally until crisp.",
         "Add sliced onion and garlic; cook 4 minutes more until softened.",
         "Make 2 small wells in the hash, crack in the eggs, cover, and cook 3–4 minutes until whites are set."
-      ]
+      ],
+      "nutrition": {
+        "calories": 360,
+        "protein": "16g",
+        "carbs": "38g",
+        "fat": "16g"
+      }
     },
     {
       "id": "classic-garlic-tomato-pasta",
@@ -92,7 +104,13 @@
         "In a skillet, warm olive oil over medium heat and saute minced garlic and diced onion for 2 minutes.",
         "Add chopped tomatoes, salt, pepper, and dried herbs; simmer 6 minutes until saucy.",
         "Toss drained pasta into the sauce with a splash of pasta water and top with grated cheese."
-      ]
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "14g",
+        "carbs": "62g",
+        "fat": "11g"
+      }
     },
     {
       "id": "lemon-herb-tuna-salad",
@@ -121,7 +139,13 @@
         "Drain canned tuna well and place in a mixing bowl.",
         "Stir in 2–3 tablespoons mayo, finely diced onion, fresh lemon juice, salt, and black pepper.",
         "Serve immediately over greens or spoon onto toasted bread slices."
-      ]
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "28g",
+        "carbs": "24g",
+        "fat": "14g"
+      }
     },
     {
       "id": "golden-grilled-cheese",
@@ -148,7 +172,13 @@
         "Butter the outer sides of two bread slices (rub lightly with a cut garlic clove if available).",
         "Layer sliced or shredded cheese between the unbuttered sides.",
         "Toast in a skillet over medium-low heat for 3 minutes per side until deeply golden and melted."
-      ]
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "17g",
+        "carbs": "34g",
+        "fat": "25g"
+      }
     },
     {
       "id": "savory-ground-beef-onion-skillet",
@@ -178,7 +208,13 @@
         "Brown ground beef with sliced onion in a hot skillet for 7–8 minutes, breaking up crumbles.",
         "Add minced garlic, 1 tablespoon soy sauce, salt, and pepper; cook 2 minutes more.",
         "Spoon the savory beef mixture over warm rice and serve."
-      ]
+      ],
+      "nutrition": {
+        "calories": 490,
+        "protein": "29g",
+        "carbs": "44g",
+        "fat": "21g"
+      }
     },
     {
       "id": "spinach-cheese-egg-scramble",
@@ -206,7 +242,13 @@
         "Whisk 3 eggs in a bowl with a pinch of salt and pepper.",
         "Melt butter in a nonstick pan over medium heat and wilt a handful of spinach with garlic for 1–2 minutes.",
         "Pour in eggs, gently fold with a spatula until soft curds form, and sprinkle cheese on top."
-      ]
+      ],
+      "nutrition": {
+        "calories": 310,
+        "protein": "24g",
+        "carbs": "4g",
+        "fat": "22g"
+      }
     },
     {
       "id": "egg-fried-rice",
@@ -235,7 +277,13 @@
         "Heat 1 tablespoon oil in a large skillet over high heat and scramble beaten eggs; transfer to a plate.",
         "Saute diced onion and garlic in the same pan for 2 minutes.",
         "Add cooked rice and toss for 4 minutes until hot. Stir in spinach, eggs, and 1–2 tablespoons soy sauce."
-      ]
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": "16g",
+        "carbs": "52g",
+        "fat": "13g"
+      }
     },
     {
       "id": "creamy-tuna-pasta",
@@ -265,7 +313,13 @@
         "Cook pasta in salted water until al dente; save 1/3 cup cooking water.",
         "Warm olive oil in a skillet, add sliced garlic for 1 minute, then toss in drained tuna and spinach.",
         "Add pasta, lemon juice, and reserved pasta water; toss until silky and season to taste."
-      ]
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "31g",
+        "carbs": "56g",
+        "fat": "10g"
+      }
     },
     {
       "id": "tuscan-white-bean-tomato-stew",
@@ -296,7 +350,13 @@
         "Saute diced onion and garlic in olive oil for 3 minutes.",
         "Add chopped tomatoes, drained canned beans, and herbs; simmer 10 minutes, mashing a few beans to thicken.",
         "Stir in spinach until wilted and serve hot with toasted bread."
-      ]
+      ],
+      "nutrition": {
+        "calories": 330,
+        "protein": "16g",
+        "carbs": "49g",
+        "fat": "7g"
+      }
     },
     {
       "id": "cheesy-chicken-quesadilla",
@@ -325,7 +385,13 @@
         "Cook bite-sized chicken pieces with salt and spices for 6 minutes until cooked through.",
         "Lay a tortilla in a warm skillet, top half with cheese, chicken, onion, and beans, then fold.",
         "Cook 2 minutes per side until crisp and cheese is melted."
-      ]
+      ],
+      "nutrition": {
+        "calories": 470,
+        "protein": "35g",
+        "carbs": "36g",
+        "fat": "20g"
+      }
     },
     {
       "id": "garlic-butter-chicken-pasta",
@@ -355,7 +421,13 @@
         "Boil pasta in salted water and reserve 1/2 cup pasta water.",
         "Season and sear diced chicken in butter until cooked through (6 minutes).",
         "Add garlic and spinach for 1 minute, then toss in pasta, cheese, and a splash of pasta water."
-      ]
+      ],
+      "nutrition": {
+        "calories": 510,
+        "protein": "36g",
+        "carbs": "52g",
+        "fat": "17g"
+      }
     },
     {
       "id": "spanish-potato-omelette",
@@ -383,7 +455,13 @@
         "Thinly slice potatoes and onion; cook gently in olive oil for 10–12 minutes until tender.",
         "Whisk 5 eggs with salt and pepper, pour over the potatoes, and sprinkle cheese on top.",
         "Cook on low heat for 5–6 minutes until set, then slice into wedges."
-      ]
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "18g",
+        "carbs": "26g",
+        "fat": "18g"
+      }
     },
     {
       "id": "cheesy-tuna-melt",
@@ -411,7 +489,13 @@
         "Mix drained tuna with mayo, salt, and pepper.",
         "Toast bread slices, spread tuna mixture on top, add a tomato slice and cheese.",
         "Broil or cover in a skillet for 2–3 minutes until cheese melts."
-      ]
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "29g",
+        "carbs": "28g",
+        "fat": "20g"
+      }
     },
     {
       "id": "beef-bean-chili-skillet",
@@ -442,7 +526,13 @@
         "Brown ground beef with diced onion and garlic in a deep skillet for 6 minutes.",
         "Stir in chili powder, cumin, chopped tomatoes, and drained beans.",
         "Simmer 10 minutes until thickened and top with shredded cheese."
-      ]
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "30g",
+        "carbs": "32g",
+        "fat": "18g"
+      }
     },
     {
       "id": "lemon-garlic-roast-potatoes",
@@ -471,7 +561,13 @@
         "Cut potatoes into small bite-sized chunks and pat dry.",
         "Crisp in oil and butter over medium heat for 15 minutes, turning occasionally.",
         "Toss with minced garlic, rosemary, and fresh lemon juice for the final 2 minutes."
-      ]
+      ],
+      "nutrition": {
+        "calories": 280,
+        "protein": "5g",
+        "carbs": "39g",
+        "fat": "12g"
+      }
     },
     {
       "id": "tomato-egg-stir-fry",
@@ -500,7 +596,13 @@
         "Soft-scramble beaten eggs in a hot oiled pan for 1 minute and set aside.",
         "Stir-fry wedged tomatoes and garlic for 3 minutes with a pinch of salt and sugar.",
         "Return eggs to the pan, fold gently, and serve warm over steamed rice."
-      ]
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "16g",
+        "carbs": "46g",
+        "fat": "11g"
+      }
     },
     {
       "id": "cheesy-garlic-bread-toast",
@@ -526,7 +628,13 @@
       "steps": [
         "Mix softened butter with finely minced garlic and dried herbs.",
         "Spread on bread slices, top with grated cheese, and broil or pan-toast 3–4 minutes until bubbly."
-      ]
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": "11g",
+        "carbs": "27g",
+        "fat": "15g"
+      }
     },
     {
       "id": "creamy-mushroom-garlic-pasta",
@@ -556,7 +664,13 @@
         "Cook pasta in salted water and reserve 1/2 cup cooking water.",
         "Brown sliced mushrooms in butter over medium-high heat for 5 minutes; add garlic and spinach.",
         "Toss pasta with mushrooms, grated cheese, and a splash of pasta water until glossy."
-      ]
+      ],
+      "nutrition": {
+        "calories": 440,
+        "protein": "16g",
+        "carbs": "58g",
+        "fat": "16g"
+      }
     },
     {
       "id": "chicken-bean-rice-bowl",
@@ -587,7 +701,13 @@
         "Season and cook diced chicken in a skillet for 6–7 minutes.",
         "Warm drained beans alongside the chicken with a squeeze of lemon.",
         "Assemble bowls with cooked rice, chicken, beans, diced tomato, and cheese."
-      ]
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": "36g",
+        "carbs": "54g",
+        "fat": "12g"
+      }
     },
     {
       "id": "baked-potato-tuna-mayo",
@@ -616,7 +736,13 @@
         "Prick a whole potato with a fork and microwave 8–10 minutes (turning halfway) until tender.",
         "Mix drained tuna with mayo, finely chopped onion, salt, and pepper.",
         "Split the hot potato, fluff with a fork, top with cheese and tuna salad."
-      ]
+      ],
+      "nutrition": {
+        "calories": 460,
+        "protein": "31g",
+        "carbs": "48g",
+        "fat": "15g"
+      }
     },
     {
       "id": "broccoli-cheese-rice-skillet",
@@ -645,7 +771,13 @@
         "Melt butter in a saucepan, saute garlic 1 minute, then add rice and broth; simmer covered 12 minutes.",
         "Stir in small broccoli florets for the last 4 minutes until bright green and tender.",
         "Remove from heat and fold in shredded cheese until creamy."
-      ]
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": "13g",
+        "carbs": "49g",
+        "fat": "14g"
+      }
     },
     {
       "id": "garlic-beef-pasta-skillet",
@@ -676,7 +808,13 @@
         "Boil pasta in salted water until al dente.",
         "Brown ground beef with onion and garlic in a skillet; drain excess fat.",
         "Add chopped tomatoes and dried basil, simmer 6 minutes, then toss with pasta and cheese."
-      ]
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": "31g",
+        "carbs": "56g",
+        "fat": "18g"
+      }
     },
     {
       "id": "savory-oat-egg-bowl",
@@ -706,7 +844,13 @@
         "Simmer 1/2 cup rolled oats in 1 cup water or broth with a pinch of salt for 5 minutes.",
         "Stir in grated cheese and a handful of spinach until wilted.",
         "Top with a fried or soft-boiled egg and black pepper."
-      ]
+      ],
+      "nutrition": {
+        "calories": 330,
+        "protein": "18g",
+        "carbs": "31g",
+        "fat": "15g"
+      }
     },
     {
       "id": "crispy-bean-cheese-quesadilla",
@@ -735,7 +879,13 @@
         "Lightly mash drained beans with a fork, garlic, cumin, and salt.",
         "Spread onto a tortilla with shredded cheese and diced onion, then fold.",
         "Toast in a lightly oiled skillet 2–3 minutes per side until crisp."
-      ]
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "19g",
+        "carbs": "44g",
+        "fat": "17g"
+      }
     },
     {
       "id": "lemon-butter-chicken-potatoes",
@@ -764,7 +914,13 @@
         "Cook small diced potatoes in olive oil for 10 minutes until golden.",
         "Push potatoes aside, add seasoned chicken strips, and cook 6–7 minutes.",
         "Finish with butter, minced garlic, and fresh lemon juice."
-      ]
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "33g",
+        "carbs": "30g",
+        "fat": "19g"
+      }
     },
     {
       "id": "egg-mayo-salad-sandwich",
@@ -793,7 +949,13 @@
         "Boil eggs for 9 minutes, cool in cold water, peel, and chop.",
         "Mash with mayo, finely minced onion, salt, and black pepper.",
         "Spread onto bread with a few spinach leaves."
-      ]
+      ],
+      "nutrition": {
+        "calories": 370,
+        "protein": "17g",
+        "carbs": "29g",
+        "fat": "20g"
+      }
     },
     {
       "id": "garlic-carrot-chicken-stir-fry",
@@ -822,7 +984,2606 @@
         "Slice chicken and carrots thinly so they cook rapidly.",
         "Stir-fry chicken in hot oil for 5 minutes; add carrots, broccoli, and garlic for 5 minutes.",
         "Toss with 2 tablespoons soy sauce and serve over cooked rice."
-      ]
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "32g",
+        "carbs": "48g",
+        "fat": "10g"
+      }
+    },
+    {
+      "id": "crispy-miso-butter-salmon-rice",
+      "title": "Crispy Glazed Salmon with Garlic Sesame Rice",
+      "description": "Pan-seared salmon fillets finished in a savory garlic soy-butter glaze over fluffy rice.",
+      "prepTime": "5 min",
+      "cookTime": "12 min",
+      "totalMinutes": 17,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "salmon",
+        "rice",
+        "garlic",
+        "butter",
+        "lemon",
+        "spinach"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "black pepper"
+      ],
+      "steps": [
+        "Pat salmon dry and season with black pepper.",
+        "Sear skin-side down in a hot skillet for 4 minutes until crisp, then flip for 3 minutes.",
+        "Melt butter with minced garlic, 1 tablespoon soy sauce, and lemon juice; spoon glaze over salmon.",
+        "Serve over warm rice with quickly wilted spinach."
+      ],
+      "nutrition": {
+        "calories": 510,
+        "protein": "35g",
+        "carbs": "44g",
+        "fat": "21g"
+      }
+    },
+    {
+      "id": "honey-garlic-shrimp-zucchini",
+      "title": "12-Minute Honey Garlic Shrimp & Zucchini Skillet",
+      "description": "Plump, juicy shrimp seared with tender zucchini coins in a glossy honey-garlic sauce.",
+      "prepTime": "5 min",
+      "cookTime": "7 min",
+      "totalMinutes": 12,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "shrimp",
+        "zucchini",
+        "garlic",
+        "lemon",
+        "butter"
+      ],
+      "pantry": [
+        "honey",
+        "soy sauce",
+        "olive oil",
+        "red pepper flakes"
+      ],
+      "steps": [
+        "Toss peeled shrimp with salt and pepper.",
+        "Saute sliced zucchini in olive oil for 3 minutes until lightly browned; transfer to a plate.",
+        "Melt butter in the pan, sear shrimp with minced garlic for 2 minutes, then add honey, soy sauce, and lemon juice.",
+        "Return zucchini to the skillet, toss 1 minute to coat, and serve."
+      ],
+      "nutrition": {
+        "calories": 270,
+        "protein": "26g",
+        "carbs": "16g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "mediterranean-chickpea-feta-skillet",
+      "title": "Warm Mediterranean Chickpea & Feta Skillet",
+      "description": "Protein-rich chickpeas simmered with burst tomatoes, garlic, spinach, and tangy crumbled feta.",
+      "prepTime": "5 min",
+      "cookTime": "12 min",
+      "totalMinutes": 17,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "chickpeas",
+        "tomato",
+        "feta",
+        "spinach",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Warm olive oil in a skillet and saute sliced garlic for 1 minute.",
+        "Add chopped tomatoes, drained chickpeas, and oregano; simmer 8 minutes until saucy.",
+        "Fold in spinach until wilted, squeeze fresh lemon over top, and finish with crumbled feta."
+      ],
+      "nutrition": {
+        "calories": 360,
+        "protein": "17g",
+        "carbs": "42g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "creamy-coconut-lentil-curry",
+      "title": "20-Minute Creamy Coconut Red Lentil Curry",
+      "description": "Velvety, comforting lentils simmered in coconut milk with garlic, onion, and warm spices.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "lentils",
+        "coconut milk",
+        "tomato",
+        "onion",
+        "garlic",
+        "spinach"
+      ],
+      "pantry": [
+        "curry powder",
+        "cumin",
+        "olive oil",
+        "salt"
+      ],
+      "steps": [
+        "Saute diced onion and garlic in olive oil for 3 minutes; stir in curry powder and cumin.",
+        "Add rinsed lentils, chopped tomatoes, coconut milk, and 1/2 cup water.",
+        "Simmer 12-14 minutes until lentils are tender, then stir in spinach until wilted."
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": "16g",
+        "carbs": "46g",
+        "fat": "15g"
+      }
+    },
+    {
+      "id": "crispy-tofu-peanut-noodles",
+      "title": "15-Minute Crispy Tofu & Peanut Sesame Noodles",
+      "description": "Golden pan-fried tofu tossed with noodles and a rich, savory peanut-garlic sauce.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "tofu",
+        "pasta",
+        "peanut butter",
+        "garlic",
+        "carrot",
+        "lemon"
+      ],
+      "pantry": [
+        "soy sauce",
+        "cooking oil",
+        "warm water",
+        "chili flakes"
+      ],
+      "steps": [
+        "Boil pasta or noodles until tender, then drain.",
+        "Pan-fry cubed tofu in oil for 6 minutes until crisp and golden on edges.",
+        "Whisk peanut butter, soy sauce, minced garlic, lemon juice, and 2 tablespoons warm water until smooth.",
+        "Toss noodles, tofu, and shredded carrot in the peanut sauce."
+      ],
+      "nutrition": {
+        "calories": 490,
+        "protein": "24g",
+        "carbs": "56g",
+        "fat": "19g"
+      }
+    },
+    {
+      "id": "turkish-cilbir-yogurt-eggs",
+      "title": "Turkish Cilbir (Garlic Yogurt & Spiced Butter Eggs)",
+      "description": "Creamy garlic yogurt topped with soft eggs and warm paprika butter—serve with crusty bread.",
+      "prepTime": "5 min",
+      "cookTime": "8 min",
+      "totalMinutes": 13,
+      "servings": 1,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "yogurt",
+        "garlic",
+        "butter",
+        "bread",
+        "lemon"
+      ],
+      "pantry": [
+        "paprika",
+        "chili flakes",
+        "salt",
+        "olive oil"
+      ],
+      "steps": [
+        "Mix Greek yogurt with finely grated garlic, a pinch of salt, and a squeeze of lemon; spread on a plate.",
+        "Poach or soft-fry 2 eggs until whites are set and yolks remain runny.",
+        "Melt butter with paprika and chili flakes for 30 seconds until foaming.",
+        "Place eggs over yogurt, drizzle with spiced butter, and serve with toasted bread."
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": "21g",
+        "carbs": "18g",
+        "fat": "18g"
+      }
+    },
+    {
+      "id": "shakshuka-spiced-tomato-eggs",
+      "title": "One-Pan Shakshuka (Spiced Tomato & Baked Eggs)",
+      "description": "Rich, smoky tomato and bell pepper sauce with eggs gently poached right in the skillet.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "tomato",
+        "bell pepper",
+        "onion",
+        "garlic",
+        "feta"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "paprika",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Saute diced onion and bell pepper in olive oil for 5 minutes; add garlic, cumin, and paprika.",
+        "Pour in chopped tomatoes and simmer 6 minutes until thickened.",
+        "Make 4 wells, crack in eggs, cover, and cook 4-5 minutes until whites set. Top with feta."
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": "17g",
+        "carbs": "16g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "sweet-potato-black-bean-tacos",
+      "title": "Roasted Sweet Potato & Black Bean Tacos",
+      "description": "Caramelized diced sweet potatoes paired with spiced black beans, avocado, and lime.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "sweet potato",
+        "beans",
+        "tortilla",
+        "avocado",
+        "onion",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "chili powder",
+        "salt"
+      ],
+      "steps": [
+        "Dice sweet potato into small 1/2-inch cubes and pan-roast in olive oil with cumin and salt for 12 minutes.",
+        "Stir in drained black beans and diced onion for 2 minutes until warmed through.",
+        "Spoon into warm tortillas and top with sliced avocado and fresh lime or lemon juice."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "15g",
+        "carbs": "58g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "pesto-chicken-zucchini-pasta",
+      "title": "15-Minute Pesto Chicken & Zucchini Pasta",
+      "description": "Bright basil pesto coats tender chicken, pasta, and sauteed zucchini for zero-fuss flavor.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "pasta",
+        "pesto",
+        "zucchini",
+        "cheese",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Boil pasta in salted water and reserve 1/3 cup pasta water.",
+        "Sear diced chicken and sliced zucchini in olive oil with garlic for 6-7 minutes.",
+        "Toss pasta with chicken, pesto, grated cheese, and a splash of pasta water."
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": "37g",
+        "carbs": "48g",
+        "fat": "20g"
+      }
+    },
+    {
+      "id": "cabbage-ground-beef-egg-roll-bowl",
+      "title": "15-Minute Deconstructed Egg Roll Bowl",
+      "description": "Savory ground beef, shredded cabbage, and carrots stir-fried in a ginger-garlic soy glaze.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "cabbage",
+        "carrot",
+        "garlic",
+        "onion"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "cooking oil",
+        "black pepper"
+      ],
+      "steps": [
+        "Brown ground beef in a large skillet for 5 minutes.",
+        "Add shredded cabbage, grated carrot, onion, and garlic; stir-fry 4-5 minutes until crisp-tender.",
+        "Splash with soy sauce and sesame oil, toss well, and serve hot."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "27g",
+        "carbs": "14g",
+        "fat": "19g"
+      }
+    },
+    {
+      "id": "smoky-bacon-carbonara-pasta",
+      "title": "Authentic 15-Minute Bacon & Egg Carbonara",
+      "description": "Silky egg-and-cheese emulsion clinging to hot pasta with crispy bacon and cracked pepper.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Medium",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "pasta",
+        "bacon",
+        "eggs",
+        "cheese",
+        "garlic"
+      ],
+      "pantry": [
+        "black pepper",
+        "salt",
+        "pasta water"
+      ],
+      "steps": [
+        "Boil pasta in salted water; reserve 1/2 cup hot pasta water.",
+        "Crisp chopped bacon in a skillet with a smashed garlic clove; remove garlic.",
+        "Whisk eggs with finely grated cheese and generous black pepper.",
+        "Off heat, toss hot drained pasta with bacon, then quickly stir in egg mixture and pasta water until glossy."
+      ],
+      "nutrition": {
+        "calories": 560,
+        "protein": "26g",
+        "carbs": "58g",
+        "fat": "24g"
+      }
+    },
+    {
+      "id": "avocado-chickpea-smash-toast",
+      "title": "Zesty Smashed Chickpea & Avocado Toast",
+      "description": "Creamy mashed avocado and chickpeas with lemon and garlic piled onto crunchy toast.",
+      "prepTime": "6 min",
+      "cookTime": "3 min",
+      "totalMinutes": 9,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "avocado",
+        "chickpeas",
+        "bread",
+        "lemon",
+        "garlic",
+        "tomato"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "chili flakes"
+      ],
+      "steps": [
+        "Toast bread slices until crisp and golden.",
+        "Mash drained chickpeas and ripe avocado together with lemon juice, grated garlic, salt, and pepper.",
+        "Spread onto toast and top with diced tomato and chili flakes."
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": "13g",
+        "carbs": "44g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "greek-couscous-chicken-bowl",
+      "title": "15-Minute Lemon Herb Chicken & Couscous Bowl",
+      "description": "Fluffy 5-minute couscous topped with seared chicken, tomatoes, feta, and lemon dressing.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "couscous",
+        "tomato",
+        "feta",
+        "lemon",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "water or broth"
+      ],
+      "steps": [
+        "Pour boiling water or broth over couscous (1:1 ratio), cover, and let steam 5 minutes.",
+        "Season diced chicken with oregano, garlic, salt, and olive oil; sear 6-7 minutes.",
+        "Fluff couscous with lemon juice and top with chicken, chopped tomatoes, and feta."
+      ],
+      "nutrition": {
+        "calories": 460,
+        "protein": "36g",
+        "carbs": "46g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "crispy-garlic-parmesan-cauliflower",
+      "title": "Crispy Skillet Garlic Parmesan Cauliflower",
+      "description": "Golden caramelized cauliflower florets tossed with garlic butter and nutty melted cheese.",
+      "prepTime": "5 min",
+      "cookTime": "14 min",
+      "totalMinutes": 19,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "cauliflower",
+        "cheese",
+        "garlic",
+        "butter",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried parsley"
+      ],
+      "steps": [
+        "Cut cauliflower into small flat-sided florets for maximum browning.",
+        "Sear in olive oil over medium-high heat for 10 minutes until charred on edges.",
+        "Lower heat, add butter and minced garlic for 2 minutes, then toss with grated cheese and lemon juice."
+      ],
+      "nutrition": {
+        "calories": 240,
+        "protein": "10g",
+        "carbs": "14g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "creamy-corn-bacon-potato-chowder",
+      "title": "20-Minute Quick Corn, Bacon & Potato Chowder",
+      "description": "Thick, cozy chowder made with diced potatoes, sweet corn, smoky bacon, and onion.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": false,
+      "ingredients": [
+        "corn",
+        "potatoes",
+        "bacon",
+        "onion",
+        "garlic",
+        "milk"
+      ],
+      "pantry": [
+        "butter",
+        "flour (optional)",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Cook chopped bacon in a pot until crisp; saute diced onion and garlic in the drippings.",
+        "Add small diced potatoes, corn, and 1.5 cups water or broth; simmer 10 minutes until potatoes are tender.",
+        "Stir in milk (mash a few potato cubes to thicken) and season with salt and pepper."
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": "14g",
+        "carbs": "44g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "thai-coconut-shrimp-rice-bowl",
+      "title": "15-Minute Coconut Lime Shrimp & Rice",
+      "description": "Fragrant coconut-simmered shrimp with garlic, bell pepper, and bright lime over rice.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "shrimp",
+        "coconut milk",
+        "bell pepper",
+        "garlic",
+        "rice",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "soy sauce",
+        "chili flakes",
+        "salt"
+      ],
+      "steps": [
+        "Saute sliced bell pepper and garlic in oil for 3 minutes.",
+        "Pour in 1/2 cup coconut milk and 1 tablespoon soy sauce; simmer 3 minutes.",
+        "Add shrimp and cook 3 minutes until pink. Finish with lime/lemon juice and serve over rice."
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "28g",
+        "carbs": "48g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "halloumi-tomato-chickpea-salad",
+      "title": "Crispy Seared Cheese, Chickpea & Tomato Salad",
+      "description": "Warm golden cheese paired with herb-tossed chickpeas, spinach, and juicy tomatoes.",
+      "prepTime": "5 min",
+      "cookTime": "5 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "feta",
+        "chickpeas",
+        "tomato",
+        "spinach",
+        "lemon",
+        "onion"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Toss spinach, halved tomatoes, drained chickpeas, and thinly sliced onion in a bowl.",
+        "Whisk olive oil, lemon juice, oregano, salt, and pepper; drizzle over salad.",
+        "Top with feta or pan-seared firm cheese slices."
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "17g",
+        "carbs": "34g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "spicy-turkey-rice-skillet",
+      "title": "18-Minute Ground Turkey, Corn & Bean Skillet",
+      "description": "Lean high-protein ground turkey cooked with beans, sweet corn, tomatoes, and rice.",
+      "prepTime": "5 min",
+      "cookTime": "13 min",
+      "totalMinutes": 18,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "turkey",
+        "beans",
+        "corn",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "paprika",
+        "salt"
+      ],
+      "steps": [
+        "Brown ground turkey with diced onion in olive oil for 6 minutes.",
+        "Stir in cumin, paprika, chopped tomatoes, drained beans, and corn; simmer 5 minutes.",
+        "Serve over cooked rice or fold rice straight into the skillet."
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "33g",
+        "carbs": "49g",
+        "fat": "10g"
+      }
+    },
+    {
+      "id": "crispy-smashed-garlic-potatoes",
+      "title": "Crispy Pan-Smashed Garlic Herb Potatoes",
+      "description": "Tender boiled potatoes smashed flat and pan-crisped in garlic butter until crunchy.",
+      "prepTime": "5 min",
+      "cookTime": "18 min",
+      "totalMinutes": 23,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "potatoes",
+        "butter",
+        "garlic",
+        "cheese"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried rosemary"
+      ],
+      "steps": [
+        "Boil small potatoes for 10 minutes until fork-tender, then drain.",
+        "Gently smash each potato flat with the bottom of a glass.",
+        "Pan-fry in olive oil and butter for 4 minutes per side with garlic and rosemary until crisp; top with cheese."
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": "7g",
+        "carbs": "36g",
+        "fat": "13g"
+      }
+    },
+    {
+      "id": "creamy-pesto-gnocchi-spinach",
+      "title": "10-Minute Creamy Pesto Pasta & Spinach",
+      "description": "Ultra-fast basil pesto pasta enriched with wilted spinach, garlic, and melted cheese.",
+      "prepTime": "3 min",
+      "cookTime": "7 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "pasta",
+        "pesto",
+        "spinach",
+        "cheese",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "pasta water"
+      ],
+      "steps": [
+        "Cook pasta in salted water and reserve 1/3 cup starchy water.",
+        "Off heat, toss hot pasta with pesto, baby spinach, minced garlic, and grated cheese.",
+        "Add pasta water 1 tablespoon at a time until silky, then finish with lemon zest."
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "15g",
+        "carbs": "54g",
+        "fat": "19g"
+      }
+    },
+    {
+      "id": "roasted-carrot-lentil-soup",
+      "title": "20-Minute Spiced Carrot & Lentil Soup",
+      "description": "Warming, velvety carrot and red lentil soup seasoned with garlic, onion, and lemon.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "carrot",
+        "lentils",
+        "onion",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "water or broth",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Saute diced onion, thinly sliced carrots, and garlic in olive oil for 4 minutes.",
+        "Add cumin, rinsed lentils, and 3 cups water or broth.",
+        "Simmer 12-14 minutes until soft; mash lightly with a fork and finish with lemon juice."
+      ],
+      "nutrition": {
+        "calories": 310,
+        "protein": "17g",
+        "carbs": "48g",
+        "fat": "6g"
+      }
+    },
+    {
+      "id": "garlic-butter-steak-bites-potatoes",
+      "title": "15-Minute Garlic Butter Beef Bites & Potatoes",
+      "description": "Tender seared beef cubes and golden potatoes tossed together in sizzling garlic butter.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "potatoes",
+        "butter",
+        "garlic",
+        "broccoli"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried thyme"
+      ],
+      "steps": [
+        "Pan-fry small diced potatoes in olive oil for 8 minutes until golden; set aside.",
+        "Sear bite-sized beef cubes in the hot skillet for 3-4 minutes until browned.",
+        "Toss potatoes, steamed broccoli, butter, garlic, and thyme back into the pan for 1 minute."
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": "34g",
+        "carbs": "32g",
+        "fat": "23g"
+      }
+    },
+    {
+      "id": "banana-oat-protein-pancakes",
+      "title": "10-Minute 3-Ingredient Banana Oat Pancakes",
+      "description": "Naturally sweet, flourless pancakes made from ripe bananas, rolled oats, and eggs.",
+      "prepTime": "3 min",
+      "cookTime": "7 min",
+      "totalMinutes": 10,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "banana",
+        "oats",
+        "eggs",
+        "butter"
+      ],
+      "pantry": [
+        "cinnamon",
+        "pinch of salt",
+        "honey or maple syrup (optional)"
+      ],
+      "steps": [
+        "Mash 1 ripe banana in a bowl, whisk in 2 eggs, 1/2 cup oats, cinnamon, and a pinch of salt.",
+        "Let batter rest 2 minutes to thicken.",
+        "Cook small spoonfuls in a buttered nonstick pan for 2 minutes per side until golden."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "17g",
+        "carbs": "44g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "yogurt-berry-oat-parfait-bowl",
+      "title": "5-Minute Creamy Yogurt, Oat & Banana Bowl",
+      "description": "Zero-cook high-protein breakfast or snack layering yogurt, banana, peanut butter, and oats.",
+      "prepTime": "5 min",
+      "cookTime": "0 min",
+      "totalMinutes": 5,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "yogurt",
+        "banana",
+        "oats",
+        "peanut butter"
+      ],
+      "pantry": [
+        "cinnamon",
+        "honey (optional)"
+      ],
+      "steps": [
+        "Spoon Greek yogurt into a bowl.",
+        "Top with sliced banana, rolled oats, a drizzle of peanut butter, and a dash of cinnamon."
+      ],
+      "nutrition": {
+        "calories": 360,
+        "protein": "21g",
+        "carbs": "46g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "stuffed-bell-pepper-skillet",
+      "title": "20-Minute Unstuffed Bell Pepper & Rice Skillet",
+      "description": "All the flavor of classic stuffed peppers—beef, bell peppers, tomatoes, and melted cheese—in one pan.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "bell pepper",
+        "beef",
+        "rice",
+        "tomato",
+        "onion",
+        "cheese"
+      ],
+      "pantry": [
+        "olive oil",
+        "garlic powder",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Brown ground beef with diced onion and chopped bell peppers for 7 minutes.",
+        "Stir in chopped tomatoes, cooked rice, garlic powder, salt, and pepper; simmer 5 minutes.",
+        "Top with shredded cheese, cover 2 minutes to melt, and serve."
+      ],
+      "nutrition": {
+        "calories": 440,
+        "protein": "28g",
+        "carbs": "42g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "crispy-chickpea-spinach-couscous",
+      "title": "15-Minute Spiced Chickpea & Spinach Couscous",
+      "description": "Quick pan-crisped chickpeas tossed with fluffy couscous, garlic, spinach, and lemon.",
+      "prepTime": "4 min",
+      "cookTime": "11 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "chickpeas",
+        "couscous",
+        "spinach",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "paprika",
+        "salt"
+      ],
+      "steps": [
+        "Steam couscous with boiling water (1:1) for 5 minutes in a covered bowl.",
+        "Crisp drained chickpeas in olive oil with cumin, paprika, and garlic for 6 minutes.",
+        "Fold in spinach until wilted, toss with fluffed couscous, and finish with lemon juice."
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": "16g",
+        "carbs": "58g",
+        "fat": "10g"
+      }
+    },
+    {
+      "id": "garlic-lemon-butter-salmon-potatoes",
+      "title": "18-Minute Pan Salmon with Garlic Broccoli & Potatoes",
+      "description": "Balanced single-skillet dinner pairing crispy salmon with tender broccoli and potatoes.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "salmon",
+        "broccoli",
+        "potatoes",
+        "butter",
+        "lemon",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Pan-cook small diced potatoes in olive oil for 8 minutes until tender and crisp.",
+        "Push potatoes aside, sear salmon fillets 3-4 minutes per side, and toss broccoli florets in the pan.",
+        "Finish everything with melted garlic butter and fresh lemon juice."
+      ],
+      "nutrition": {
+        "calories": 490,
+        "protein": "34g",
+        "carbs": "30g",
+        "fat": "25g"
+      }
+    },
+    {
+      "id": "creamy-avocado-tuna-salad",
+      "title": "No-Mayo Creamy Avocado & Tuna Salad",
+      "description": "Fresh, heart-healthy tuna salad using ripe mashed avocado instead of mayonnaise.",
+      "prepTime": "6 min",
+      "cookTime": "0 min",
+      "totalMinutes": 6,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "tuna",
+        "avocado",
+        "lemon",
+        "onion",
+        "tomato",
+        "bread"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "mustard (optional)"
+      ],
+      "steps": [
+        "Mash ripe avocado with lemon juice, salt, and pepper.",
+        "Fold in drained tuna, finely diced onion, and chopped tomato.",
+        "Serve in a bowl or over toasted bread."
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": "28g",
+        "carbs": "20g",
+        "fat": "15g"
+      }
+    },
+    {
+      "id": "tofu-broccoli-garlic-stir-fry",
+      "title": "15-Minute Crispy Tofu & Broccoli Garlic Stir-Fry",
+      "description": "Golden tofu cubes and crisp-tender broccoli coated in a savory garlic soy glaze over rice.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "tofu",
+        "broccoli",
+        "garlic",
+        "rice",
+        "carrot"
+      ],
+      "pantry": [
+        "soy sauce",
+        "cornstarch (optional)",
+        "cooking oil",
+        "sesame oil"
+      ],
+      "steps": [
+        "Pan-sear cubed tofu in hot oil for 6 minutes until golden.",
+        "Add broccoli florets, sliced carrot, and minced garlic; stir-fry 4 minutes.",
+        "Pour in 2 tablespoons soy sauce and 1 teaspoon sesame oil; serve over warm rice."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "23g",
+        "carbs": "50g",
+        "fat": "13g"
+      }
+    },
+    {
+      "id": "french-onion-cheesy-bean-toast",
+      "title": "Caramelized Onion & Melty Cheese Bean Toast",
+      "description": "Sweet slow-browned onions and savory white beans broiled with cheese on crusty bread.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "onion",
+        "beans",
+        "bread",
+        "cheese",
+        "butter",
+        "garlic"
+      ],
+      "pantry": [
+        "dried thyme",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Saute thinly sliced onions in butter for 10 minutes until deeply golden and sweet.",
+        "Stir in drained beans, minced garlic, and thyme for 3 minutes.",
+        "Pile onto toasted bread, top with shredded cheese, and broil 2 minutes until bubbling."
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": "18g",
+        "carbs": "42g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "mushroom-bacon-cream-pasta",
+      "title": "18-Minute Smoky Bacon & Mushroom Garlic Pasta",
+      "description": "Savory browned mushrooms and crisp bacon tossed with pasta, garlic, and parmesan.",
+      "prepTime": "5 min",
+      "cookTime": "13 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "pasta",
+        "mushroom",
+        "bacon",
+        "garlic",
+        "cheese",
+        "spinach"
+      ],
+      "pantry": [
+        "black pepper",
+        "salt",
+        "pasta water"
+      ],
+      "steps": [
+        "Boil pasta in salted water; reserve 1/2 cup cooking water.",
+        "Crisp chopped bacon in a skillet, then brown sliced mushrooms and garlic in the drippings for 5 minutes.",
+        "Toss pasta, spinach, grated cheese, and pasta water together until glossy."
+      ],
+      "nutrition": {
+        "calories": 530,
+        "protein": "24g",
+        "carbs": "58g",
+        "fat": "22g"
+      }
+    },
+    {
+      "id": "sweet-potato-egg-breakfast-skillet",
+      "title": "Sweet Potato, Spinach & Egg Skillet",
+      "description": "Naturally sweet pan-roasted sweet potatoes with garlicky spinach and runny eggs.",
+      "prepTime": "5 min",
+      "cookTime": "14 min",
+      "totalMinutes": 19,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "sweet potato",
+        "eggs",
+        "spinach",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "paprika",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Pan-cook small diced sweet potatoes and onion in olive oil with paprika for 10 minutes until tender.",
+        "Stir in garlic and spinach until wilted.",
+        "Make 2-4 wells, crack in eggs, cover, and cook 4 minutes until set."
+      ],
+      "nutrition": {
+        "calories": 330,
+        "protein": "16g",
+        "carbs": "34g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "cauliflower-fried-rice",
+      "title": "12-Minute Low-Carb Cauliflower Egg Fried Rice",
+      "description": "Finely chopped cauliflower stir-fried with eggs, carrots, corn, and garlic soy sauce.",
+      "prepTime": "5 min",
+      "cookTime": "7 min",
+      "totalMinutes": 12,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "cauliflower",
+        "eggs",
+        "carrot",
+        "corn",
+        "garlic",
+        "onion"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "cooking oil"
+      ],
+      "steps": [
+        "Finely chop or grate cauliflower into rice-sized grains.",
+        "Scramble eggs in a hot skillet and set aside.",
+        "Stir-fry onion, diced carrot, corn, and cauliflower rice for 5 minutes; toss with soy sauce and eggs."
+      ],
+      "nutrition": {
+        "calories": 240,
+        "protein": "15g",
+        "carbs": "19g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "mediterranean-tuna-white-bean-salad",
+      "title": "5-Minute Tuscan Tuna, White Bean & Lemon Salad",
+      "description": "No-cook Italian pantry classic combining flaky tuna, creamy beans, onion, and lemon.",
+      "prepTime": "5 min",
+      "cookTime": "0 min",
+      "totalMinutes": 5,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "tuna",
+        "beans",
+        "onion",
+        "tomato",
+        "lemon",
+        "spinach"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Combine drained tuna, rinsed white beans, thinly sliced onion, chopped tomato, and spinach.",
+        "Dress with olive oil, fresh lemon juice, oregano, salt, and black pepper."
+      ],
+      "nutrition": {
+        "calories": 330,
+        "protein": "31g",
+        "carbs": "28g",
+        "fat": "10g"
+      }
+    },
+    {
+      "id": "creamy-coconut-chicken-curry",
+      "title": "20-Minute Quick Coconut Curry Chicken & Rice",
+      "description": "Tender chicken simmered in creamy coconut milk, tomatoes, and warm curry spices.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "coconut milk",
+        "tomato",
+        "onion",
+        "garlic",
+        "rice"
+      ],
+      "pantry": [
+        "curry powder",
+        "olive oil",
+        "salt"
+      ],
+      "steps": [
+        "Saute diced chicken, onion, and garlic in olive oil for 5 minutes.",
+        "Stir in 1 tablespoon curry powder, chopped tomatoes, and coconut milk.",
+        "Simmer 10 minutes until thickened and serve over steamed rice."
+      ],
+      "nutrition": {
+        "calories": 480,
+        "protein": "32g",
+        "carbs": "46g",
+        "fat": "18g"
+      }
+    },
+    {
+      "id": "cabbage-potato-bacon-skillet",
+      "title": "18-Minute Crispy Cabbage, Potato & Bacon Fry",
+      "description": "Hearty European-style skillet combining smoky bacon, tender potatoes, and caramelized cabbage.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": false,
+      "ingredients": [
+        "cabbage",
+        "potatoes",
+        "bacon",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "apple cider vinegar (optional)"
+      ],
+      "steps": [
+        "Cook chopped bacon in a large skillet until crisp.",
+        "Add thinly sliced potatoes and onion; cook 8 minutes until tender.",
+        "Toss in shredded cabbage and garlic; cook 4 minutes until wilted and browned at the edges."
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "13g",
+        "carbs": "34g",
+        "fat": "18g"
+      }
+    },
+    {
+      "id": "peanut-banana-baked-oatmeal-mug",
+      "title": "3-Minute Peanut Butter Banana Oat Mug Cake",
+      "description": "Warm, fluffy single-serve baked oats made in the microwave from pantry staples.",
+      "prepTime": "2 min",
+      "cookTime": "2 min",
+      "totalMinutes": 4,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "oats",
+        "banana",
+        "peanut butter",
+        "milk"
+      ],
+      "pantry": [
+        "baking powder (optional)",
+        "cinnamon",
+        "pinch of salt"
+      ],
+      "steps": [
+        "Mash half a banana in a microwave-safe mug; stir in 1/2 cup oats, 1/3 cup milk, 1 tablespoon peanut butter, and cinnamon.",
+        "Microwave for 90-110 seconds until set and fluffy."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "12g",
+        "carbs": "48g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "turkey-pesto-melted-panini",
+      "title": "8-Minute Crispy Turkey, Pesto & Cheese Melt",
+      "description": "Cafe-style pressed skillet sandwich layered with turkey, basil pesto, tomato, and cheese.",
+      "prepTime": "3 min",
+      "cookTime": "5 min",
+      "totalMinutes": 8,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "turkey",
+        "pesto",
+        "cheese",
+        "bread",
+        "tomato",
+        "butter"
+      ],
+      "pantry": [
+        "black pepper"
+      ],
+      "steps": [
+        "Spread pesto inside two bread slices and layer turkey, tomato, and cheese.",
+        "Butter the outside of the bread and toast in a skillet 2-3 minutes per side, pressing gently."
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "29g",
+        "carbs": "31g",
+        "fat": "21g"
+      }
+    },
+    {
+      "id": "garlic-shrimp-tomato-pasta",
+      "title": "15-Minute Garlic Shrimp & Burst Tomato Pasta",
+      "description": "Bright coastal pasta with seared shrimp, sweet burst tomatoes, garlic, and lemon.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "shrimp",
+        "pasta",
+        "tomato",
+        "garlic",
+        "lemon",
+        "butter"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "chili flakes"
+      ],
+      "steps": [
+        "Boil pasta in salted water and reserve 1/3 cup pasta water.",
+        "Sear shrimp in olive oil for 2 minutes; add garlic and chopped tomatoes for 3 minutes.",
+        "Toss with pasta, butter, lemon juice, and pasta water."
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "30g",
+        "carbs": "56g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "roasted-zucchini-corn-feta-tacos",
+      "title": "15-Minute Charred Zucchini, Corn & Feta Tacos",
+      "description": "Smoky pan-charred zucchini and sweet corn tucked into tortillas with tangy feta and lime.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "zucchini",
+        "corn",
+        "feta",
+        "tortilla",
+        "onion",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Char diced zucchini, corn, and onion in hot olive oil with cumin for 7 minutes.",
+        "Warm tortillas, fill with charred veggies, and top with crumbled feta and lime/lemon juice."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "12g",
+        "carbs": "46g",
+        "fat": "12g"
+      }
+    },
+    {
+      "id": "garlic-yogurt-chicken-flatbread",
+      "title": "18-Minute Garlic Yogurt Spiced Chicken Wrap",
+      "description": "Juicy spiced chicken tucked into warm tortillas with cool garlic yogurt, tomato, and onion.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "yogurt",
+        "tortilla",
+        "tomato",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "paprika",
+        "cumin",
+        "salt"
+      ],
+      "steps": [
+        "Sear chicken strips with paprika, cumin, salt, and olive oil for 7 minutes.",
+        "Mix yogurt with grated garlic and a pinch of salt.",
+        "Spread garlic yogurt on warm tortillas, add chicken, tomato, and onion, and roll up."
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "35g",
+        "carbs": "38g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "one-pot-lentil-tomato-pasta",
+      "title": "20-Minute High-Protein Lentil & Tomato Pasta",
+      "description": "Hearty plant-based Bolognese using pantry lentils simmered in garlicky tomato sauce.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "lentils",
+        "pasta",
+        "tomato",
+        "onion",
+        "garlic",
+        "carrot"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried basil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Boil pasta until al dente.",
+        "Saute finely diced onion, carrot, and garlic in olive oil for 4 minutes.",
+        "Add chopped tomatoes, cooked or quick-cooking lentils, and basil; simmer 8 minutes and toss with pasta."
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "21g",
+        "carbs": "68g",
+        "fat": "7g"
+      }
+    },
+    {
+      "id": "mediterranean-quinoa-chickpea-bowl",
+      "title": "15-Minute Mediterranean Quinoa & Chickpea Bowl",
+      "description": "Fluffy quinoa tossed with chickpeas, crisp cucumber, juicy tomato, feta, and lemon-herb dressing.",
+      "prepTime": "5 min",
+      "cookTime": "12 min",
+      "totalMinutes": 17,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "quinoa",
+        "chickpeas",
+        "cucumber",
+        "tomato",
+        "feta",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Simmer 1/2 cup rinsed quinoa in 1 cup water for 12 minutes until tender, then fluff.",
+        "Combine warm quinoa with drained chickpeas, diced cucumber, and chopped tomato.",
+        "Drizzle with olive oil, lemon juice, oregano, salt, and pepper, then top with crumbled feta."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "17g",
+        "carbs": "52g",
+        "fat": "15g"
+      }
+    },
+    {
+      "id": "crispy-eggplant-tomato-chickpea-stew",
+      "title": "20-Minute Roasted Eggplant & Chickpea Skillet",
+      "description": "Silky pan-seared eggplant cubes simmered with garlic, tomatoes, and chickpeas.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "eggplant",
+        "chickpeas",
+        "tomato",
+        "garlic",
+        "onion",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Dice eggplant into 3/4-inch cubes and sear in olive oil for 7 minutes until browned and tender.",
+        "Add diced onion, garlic, and cumin; cook 2 minutes.",
+        "Stir in chopped tomatoes and drained chickpeas; simmer 5 minutes and finish with lemon juice."
+      ],
+      "nutrition": {
+        "calories": 290,
+        "protein": "11g",
+        "carbs": "38g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "korean-inspired-beef-cucumber-rice",
+      "title": "15-Minute Sweet & Savory Beef Rice Bowl",
+      "description": "Caramelized ground beef over warm rice paired with crisp sesame cucumber and a fried egg.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "rice",
+        "cucumber",
+        "eggs",
+        "garlic"
+      ],
+      "pantry": [
+        "soy sauce",
+        "brown sugar or honey",
+        "sesame oil",
+        "chili flakes"
+      ],
+      "steps": [
+        "Brown ground beef with minced garlic for 6 minutes; stir in soy sauce, a pinch of sugar, and sesame oil.",
+        "Thinly slice cucumber and toss with a splash of soy sauce or vinegar.",
+        "Fry 2 eggs in a separate pan, then assemble bowls with rice, beef, cucumber, and egg."
+      ],
+      "nutrition": {
+        "calories": 520,
+        "protein": "33g",
+        "carbs": "48g",
+        "fat": "21g"
+      }
+    },
+    {
+      "id": "smashed-cucumber-avocado-salmon-bowl",
+      "title": "15-Minute Crispy Salmon, Avocado & Cucumber Bowl",
+      "description": "Sushi-inspired rice bowl with pan-seared salmon, creamy avocado, and crunchy cucumber.",
+      "prepTime": "6 min",
+      "cookTime": "9 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "salmon",
+        "rice",
+        "avocado",
+        "cucumber",
+        "lemon"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "cooking oil",
+        "salt"
+      ],
+      "steps": [
+        "Season salmon cubes and sear in hot oil for 5-6 minutes until crisp and cooked through.",
+        "Slice avocado and cucumber.",
+        "Serve salmon over warm rice with avocado, cucumber, lemon juice, and a drizzle of soy sauce."
+      ],
+      "nutrition": {
+        "calories": 540,
+        "protein": "34g",
+        "carbs": "44g",
+        "fat": "25g"
+      }
+    },
+    {
+      "id": "greek-tzatziki-turkey-rice-bowl",
+      "title": "18-Minute Herbed Turkey & Cucumber Yogurt Bowl",
+      "description": "Savory spiced ground turkey over rice topped with cool cucumber-garlic yogurt and tomato.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "turkey",
+        "rice",
+        "yogurt",
+        "cucumber",
+        "tomato",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "lemon juice",
+        "salt"
+      ],
+      "steps": [
+        "Brown ground turkey with oregano, garlic, and salt for 7 minutes.",
+        "Grate cucumber, squeeze out excess water, and mix with yogurt, garlic, and lemon juice.",
+        "Serve warm turkey over rice with diced tomatoes and a generous spoonful of cucumber yogurt."
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "35g",
+        "carbs": "43g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "miso-garlic-butter-pasta",
+      "title": "12-Minute Umami Garlic Butter & Cheese Pasta",
+      "description": "Minimalist pantry pasta emulsified with browned garlic butter, soy sauce, and grated cheese.",
+      "prepTime": "2 min",
+      "cookTime": "10 min",
+      "totalMinutes": 12,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "pasta",
+        "butter",
+        "garlic",
+        "cheese",
+        "spinach"
+      ],
+      "pantry": [
+        "soy sauce",
+        "black pepper",
+        "pasta water"
+      ],
+      "steps": [
+        "Boil pasta in salted water and reserve 1/2 cup pasta water.",
+        "Melt butter in a skillet, add minced garlic for 1 minute, then stir in 1 teaspoon soy sauce.",
+        "Toss pasta, spinach, grated cheese, and pasta water until glossy and coated."
+      ],
+      "nutrition": {
+        "calories": 460,
+        "protein": "16g",
+        "carbs": "56g",
+        "fat": "19g"
+      }
+    },
+    {
+      "id": "crispy-zucchini-corn-fritters",
+      "title": "15-Minute Crispy Zucchini, Corn & Feta Fritters",
+      "description": "Golden pan-fried veggie patties bound with egg and cheese—crisp outside and tender inside.",
+      "prepTime": "7 min",
+      "cookTime": "8 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "zucchini",
+        "corn",
+        "eggs",
+        "feta",
+        "onion"
+      ],
+      "pantry": [
+        "all-purpose flour",
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Grate zucchini and squeeze dry in a clean towel.",
+        "Mix zucchini, corn, beaten egg, crumbled feta, diced onion, and 3 tablespoons flour.",
+        "Pan-fry spoonfuls in olive oil for 3-4 minutes per side until golden brown."
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": "14g",
+        "carbs": "32g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "spiced-chickpea-sweet-potato-curry",
+      "title": "20-Minute Coconut Sweet Potato & Chickpea Curry",
+      "description": "Velvety, plant-based curry packed with tender sweet potato, chickpeas, and spinach.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "sweet potato",
+        "chickpeas",
+        "coconut milk",
+        "spinach",
+        "garlic",
+        "onion"
+      ],
+      "pantry": [
+        "curry powder",
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Saute diced onion, garlic, and small sweet potato cubes in olive oil with curry powder for 4 minutes.",
+        "Add drained chickpeas and coconut milk; simmer 10-12 minutes until sweet potato is fork-tender.",
+        "Fold in spinach until wilted and serve warm."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "12g",
+        "carbs": "52g",
+        "fat": "18g"
+      }
+    },
+    {
+      "id": "tuscan-shrimp-white-bean-skillet",
+      "title": "14-Minute Garlic Shrimp & Creamy White Beans",
+      "description": "High-protein coastal skillet with seared shrimp, creamy beans, tomatoes, and lemon.",
+      "prepTime": "4 min",
+      "cookTime": "10 min",
+      "totalMinutes": 14,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "shrimp",
+        "beans",
+        "tomato",
+        "garlic",
+        "spinach",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried rosemary",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Sear shrimp in olive oil for 2 minutes per side; set aside.",
+        "Add garlic, chopped tomatoes, drained white beans, and rosemary; simmer 5 minutes.",
+        "Stir in spinach, return shrimp to pan, and finish with fresh lemon juice."
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "34g",
+        "carbs": "28g",
+        "fat": "11g"
+      }
+    },
+    {
+      "id": "crunchy-peanut-cabbage-chicken-salad",
+      "title": "10-Minute Crunchy Chicken & Cabbage Peanut Salad",
+      "description": "Shredded cabbage, carrots, and cooked chicken tossed in a creamy peanut-lime dressing.",
+      "prepTime": "10 min",
+      "cookTime": "0 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "cabbage",
+        "carrot",
+        "peanut butter",
+        "lemon"
+      ],
+      "pantry": [
+        "soy sauce",
+        "warm water",
+        "garlic powder",
+        "sesame oil"
+      ],
+      "steps": [
+        "Whisk peanut butter, soy sauce, lemon juice, garlic powder, and 2 tablespoons warm water until smooth.",
+        "Toss finely shredded cabbage, grated carrot, and shredded cooked chicken with the dressing."
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": "34g",
+        "carbs": "22g",
+        "fat": "19g"
+      }
+    },
+    {
+      "id": "eggplant-pesto-melted-toast",
+      "title": "15-Minute Seared Eggplant, Pesto & Cheese Toast",
+      "description": "Savory golden eggplant slices layered with basil pesto, tomato, and melted cheese on toast.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "eggplant",
+        "pesto",
+        "cheese",
+        "bread",
+        "tomato",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Pan-sear thin eggplant rounds in olive oil with salt for 3-4 minutes per side until tender.",
+        "Spread pesto on toasted bread, layer eggplant and tomato slices, top with cheese, and broil 2 minutes."
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "16g",
+        "carbs": "34g",
+        "fat": "25g"
+      }
+    },
+    {
+      "id": "garlic-quinoa-egg-spinach-bowl",
+      "title": "15-Minute Savory Quinoa, Spinach & Soft Egg Bowl",
+      "description": "Nutty quinoa sauteed with garlic spinach and topped with a runny egg and crumbled feta.",
+      "prepTime": "3 min",
+      "cookTime": "12 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "quinoa",
+        "eggs",
+        "spinach",
+        "feta",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Cook 1/2 cup quinoa in 1 cup water for 12 minutes.",
+        "In a skillet, wilt spinach with garlic in olive oil, then fry 2 eggs.",
+        "Bowl the quinoa with spinach, top with eggs, feta, and a squeeze of lemon."
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": "20g",
+        "carbs": "36g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "cheesy-broccoli-potato-soup",
+      "title": "20-Minute Quick Broccoli Cheddar Potato Soup",
+      "description": "Velvety, comforting soup made from diced potatoes, broccoli florets, milk, and melted cheese.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "broccoli",
+        "potatoes",
+        "cheese",
+        "milk",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "butter",
+        "water or broth",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Saute diced onion and garlic in butter for 2 minutes; add small potato cubes and 2 cups broth.",
+        "Simmer 10 minutes; add chopped broccoli for the last 4 minutes until tender.",
+        "Mash lightly, stir in milk and shredded cheese off heat until smooth and creamy."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "15g",
+        "carbs": "34g",
+        "fat": "16g"
+      }
+    },
+    {
+      "id": "lemon-herb-chicken-quinoa-skillet",
+      "title": "20-Minute One-Pan Lemon Chicken & Quinoa",
+      "description": "Seared chicken breast simmered with quinoa, bell pepper, garlic, and bright lemon.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "quinoa",
+        "bell pepper",
+        "garlic",
+        "lemon",
+        "spinach"
+      ],
+      "pantry": [
+        "olive oil",
+        "water or broth",
+        "dried thyme",
+        "salt"
+      ],
+      "steps": [
+        "Sear diced chicken in olive oil for 4 minutes; add diced bell pepper and garlic.",
+        "Stir in 3/4 cup rinsed quinoa, 1.5 cups broth, thyme, and salt; simmer covered 12 minutes.",
+        "Fold in spinach and fresh lemon juice before serving."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "35g",
+        "carbs": "38g",
+        "fat": "12g"
+      }
+    },
+    {
+      "id": "crispy-tofu-coconut-curry-rice",
+      "title": "18-Minute Crispy Tofu & Coconut Curry Bowl",
+      "description": "Golden pan-seared tofu simmered in fragrant coconut curry with bell pepper and broccoli.",
+      "prepTime": "5 min",
+      "cookTime": "13 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "tofu",
+        "coconut milk",
+        "bell pepper",
+        "broccoli",
+        "garlic",
+        "rice"
+      ],
+      "pantry": [
+        "curry powder",
+        "cooking oil",
+        "soy sauce",
+        "salt"
+      ],
+      "steps": [
+        "Pan-fry cubed tofu in oil for 5 minutes until golden.",
+        "Add bell pepper, broccoli, garlic, and curry powder; stir 2 minutes.",
+        "Pour in coconut milk and 1 tablespoon soy sauce; simmer 5 minutes and serve over rice."
+      ],
+      "nutrition": {
+        "calories": 470,
+        "protein": "21g",
+        "carbs": "46g",
+        "fat": "23g"
+      }
+    },
+    {
+      "id": "bacon-avocado-egg-breakfast-wrap",
+      "title": "10-Minute Crispy Bacon, Egg & Avocado Wrap",
+      "description": "Warm tortilla stuffed with scrambled eggs, smoky bacon, creamy avocado, and melted cheese.",
+      "prepTime": "3 min",
+      "cookTime": "7 min",
+      "totalMinutes": 10,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "bacon",
+        "eggs",
+        "avocado",
+        "tortilla",
+        "cheese"
+      ],
+      "pantry": [
+        "black pepper",
+        "hot sauce (optional)"
+      ],
+      "steps": [
+        "Crisp 2 strips chopped bacon in a skillet; scramble 2 eggs in the same pan.",
+        "Layer eggs, bacon, sliced avocado, and shredded cheese onto a warm tortilla and roll tightly."
+      ],
+      "nutrition": {
+        "calories": 490,
+        "protein": "26g",
+        "carbs": "24g",
+        "fat": "32g"
+      }
+    },
+    {
+      "id": "cauliflower-chickpea-garlic-skillet",
+      "title": "18-Minute Spiced Cauliflower & Chickpea Skillet",
+      "description": "Caramelized cauliflower and crispy chickpeas tossed with cumin, garlic, and lemon yogurt.",
+      "prepTime": "5 min",
+      "cookTime": "13 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "cauliflower",
+        "chickpeas",
+        "yogurt",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "paprika",
+        "salt"
+      ],
+      "steps": [
+        "Sear small cauliflower florets and drained chickpeas in olive oil with cumin and paprika for 11 minutes.",
+        "Add minced garlic for the final minute.",
+        "Serve warm topped with a dollop of yogurt and fresh lemon juice."
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "16g",
+        "carbs": "40g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "garlic-butter-shrimp-corn-skillet",
+      "title": "10-Minute Cajun Garlic Shrimp & Sweet Corn",
+      "description": "Juicy shrimp and charred sweet corn tossed in smoky paprika garlic butter and lime.",
+      "prepTime": "3 min",
+      "cookTime": "7 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "shrimp",
+        "corn",
+        "butter",
+        "garlic",
+        "lemon"
+      ],
+      "pantry": [
+        "paprika",
+        "salt",
+        "black pepper",
+        "olive oil"
+      ],
+      "steps": [
+        "Sear corn kernels in olive oil for 3 minutes until lightly charred.",
+        "Add butter, shrimp, minced garlic, paprika, salt, and pepper; cook 3-4 minutes until shrimp turn pink.",
+        "Finish with fresh lemon or lime juice."
+      ],
+      "nutrition": {
+        "calories": 310,
+        "protein": "26g",
+        "carbs": "20g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "mediterranean-cucumber-feta-pasta-salad",
+      "title": "15-Minute Mediterranean Cucumber & Feta Pasta Salad",
+      "description": "Chilled or room-temp pasta tossed with crisp cucumber, tomatoes, chickpeas, and feta.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 3,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "pasta",
+        "cucumber",
+        "tomato",
+        "feta",
+        "chickpeas",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "dried oregano",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Boil pasta until al dente, drain, and rinse briefly under cool water.",
+        "Toss pasta with diced cucumber, chopped tomatoes, drained chickpeas, and crumbled feta.",
+        "Dress with olive oil, lemon juice, oregano, salt, and pepper."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "16g",
+        "carbs": "56g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "savory-cottage-toast-avocado-egg",
+      "title": "5-Minute Avocado, Egg & Tomato Power Toast",
+      "description": "Crunchy toast layered with mashed avocado, sliced tomato, and a soft-cooked egg.",
+      "prepTime": "3 min",
+      "cookTime": "4 min",
+      "totalMinutes": 7,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "bread",
+        "avocado",
+        "eggs",
+        "tomato",
+        "lemon"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "chili flakes"
+      ],
+      "steps": [
+        "Toast bread and mash half an avocado on top with lemon juice and salt.",
+        "Add tomato slices and top with a fried or soft-boiled egg and chili flakes."
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": "14g",
+        "carbs": "28g",
+        "fat": "21g"
+      }
+    },
+    {
+      "id": "smoky-turkey-black-bean-quesadilla",
+      "title": "10-Minute Turkey, Black Bean & Corn Quesadilla",
+      "description": "Crispy folded tortilla packed with seasoned turkey, black beans, sweet corn, and cheese.",
+      "prepTime": "4 min",
+      "cookTime": "6 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "turkey",
+        "beans",
+        "corn",
+        "tortilla",
+        "cheese"
+      ],
+      "pantry": [
+        "cooking oil",
+        "cumin",
+        "salt"
+      ],
+      "steps": [
+        "Cook ground or sliced turkey with cumin and salt for 4 minutes; stir in beans and corn.",
+        "Fill tortillas with the mixture and shredded cheese, fold, and toast 2 minutes per side until crisp."
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "33g",
+        "carbs": "40g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "garlic-mushroom-couscous-skillet",
+      "title": "15-Minute Garlic Mushroom & Spinach Couscous",
+      "description": "Earthy browned mushrooms and garlicky spinach folded into fluffy herb couscous.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "mushroom",
+        "couscous",
+        "spinach",
+        "garlic",
+        "butter",
+        "cheese"
+      ],
+      "pantry": [
+        "water or broth",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Steam couscous with boiling broth (1:1) for 5 minutes.",
+        "Brown sliced mushrooms in butter over medium-high heat for 5 minutes; add garlic and spinach.",
+        "Fluff couscous, fold in mushrooms and grated cheese, and season with black pepper."
+      ],
+      "nutrition": {
+        "calories": 370,
+        "protein": "14g",
+        "carbs": "48g",
+        "fat": "13g"
+      }
+    },
+    {
+      "id": "peanut-butter-overnight-oats",
+      "title": "5-Minute Creamy Peanut Butter Banana Oats",
+      "description": "Zero-cook creamy oats soaked in milk and yogurt with banana and peanut butter.",
+      "prepTime": "5 min",
+      "cookTime": "0 min",
+      "totalMinutes": 5,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "oats",
+        "milk",
+        "yogurt",
+        "banana",
+        "peanut butter"
+      ],
+      "pantry": [
+        "cinnamon",
+        "pinch of salt"
+      ],
+      "steps": [
+        "Stir rolled oats, milk, yogurt, cinnamon, and a pinch of salt in a jar or bowl.",
+        "Top with sliced banana and peanut butter; enjoy right away or chill overnight."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": "18g",
+        "carbs": "54g",
+        "fat": "14g"
+      }
+    },
+    {
+      "id": "pesto-salmon-tomato-skillet",
+      "title": "14-Minute Pesto Crusted Salmon & Tomatoes",
+      "description": "Tender salmon fillets topped with basil pesto and blistered cherry tomatoes.",
+      "prepTime": "4 min",
+      "cookTime": "10 min",
+      "totalMinutes": 14,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "salmon",
+        "pesto",
+        "tomato",
+        "spinach",
+        "lemon"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Season salmon fillets and sear in olive oil for 4 minutes per side.",
+        "Toss chopped tomatoes and spinach into the skillet for 2 minutes until blistered and wilted.",
+        "Spoon pesto over the warm salmon and finish with fresh lemon."
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": "34g",
+        "carbs": "8g",
+        "fat": "31g"
+      }
+    },
+    {
+      "id": "crispy-eggplant-garlic-noodles",
+      "title": "18-Minute Sticky Garlic Eggplant & Pasta",
+      "description": "Silky pan-seared eggplant tossed with pasta in a savory garlic soy-sesame glaze.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "eggplant",
+        "pasta",
+        "garlic",
+        "bell pepper",
+        "onion"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "cooking oil",
+        "honey or sugar"
+      ],
+      "steps": [
+        "Boil pasta until tender and drain.",
+        "Sear cubed eggplant in oil for 7 minutes until soft and browned; add bell pepper, onion, and garlic.",
+        "Stir in 2 tablespoons soy sauce, 1 teaspoon honey, and sesame oil; toss with pasta."
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": "12g",
+        "carbs": "66g",
+        "fat": "12g"
+      }
+    },
+    {
+      "id": "lentil-quinoa-power-bowl",
+      "title": "20-Minute Warm Lentil, Quinoa & Sweet Potato Bowl",
+      "description": "Plant-powered bowl combining hearty lentils, fluffy quinoa, sweet potato, and lemon.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "lentils",
+        "quinoa",
+        "sweet potato",
+        "spinach",
+        "lemon",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Simmer quinoa in water (1:2) for 12 minutes.",
+        "Meanwhile, pan-roast small diced sweet potato in olive oil with cumin and garlic for 12 minutes.",
+        "Fold in cooked lentils and spinach until warm, combine with quinoa, and finish with lemon."
+      ],
+      "nutrition": {
+        "calories": 440,
+        "protein": "20g",
+        "carbs": "68g",
+        "fat": "10g"
+      }
+    },
+    {
+      "id": "crispy-cabbage-tofu-stir-fry",
+      "title": "15-Minute Crispy Tofu & Cabbage Sesame Stir-Fry",
+      "description": "Golden tofu, crunchy cabbage, and carrots tossed in a light garlic-soy glaze.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "tofu",
+        "cabbage",
+        "carrot",
+        "garlic",
+        "onion"
+      ],
+      "pantry": [
+        "soy sauce",
+        "sesame oil",
+        "cooking oil",
+        "black pepper"
+      ],
+      "steps": [
+        "Pan-fry cubed tofu in hot oil for 6 minutes until crisp.",
+        "Add shredded cabbage, grated carrot, onion, and garlic; stir-fry 4 minutes.",
+        "Splash with soy sauce and sesame oil and serve hot."
+      ],
+      "nutrition": {
+        "calories": 310,
+        "protein": "20g",
+        "carbs": "20g",
+        "fat": "17g"
+      }
+    },
+    {
+      "id": "lemon-mayo-chicken-avocado-wrap",
+      "title": "8-Minute Chicken, Avocado & Mayo Salad Wrap",
+      "description": "Creamy shredded chicken tossed with mayo, avocado, lemon, and crisp cucumber in a wrap.",
+      "prepTime": "8 min",
+      "cookTime": "0 min",
+      "totalMinutes": 8,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "avocado",
+        "mayo",
+        "cucumber",
+        "tortilla",
+        "lemon"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Mix shredded cooked chicken with 1 tablespoon mayo, diced avocado, lemon juice, salt, and pepper.",
+        "Add diced cucumber, spoon onto tortillas, and roll tightly."
+      ],
+      "nutrition": {
+        "calories": 440,
+        "protein": "31g",
+        "carbs": "26g",
+        "fat": "24g"
+      }
+    },
+    {
+      "id": "roasted-cauliflower-bacon-mac",
+      "title": "20-Minute Cauliflower, Bacon & Cheese Pasta",
+      "description": "Comforting stovetop cheese pasta boosted with caramelized cauliflower and smoky bacon.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "cauliflower",
+        "bacon",
+        "pasta",
+        "cheese",
+        "milk",
+        "garlic"
+      ],
+      "pantry": [
+        "butter",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Boil pasta and small cauliflower florets together in salted water for 9 minutes, then drain.",
+        "Crisp chopped bacon in a skillet; add garlic, milk, and shredded cheese to form a quick sauce.",
+        "Fold pasta and cauliflower into the cheese sauce and serve hot."
+      ],
+      "nutrition": {
+        "calories": 510,
+        "protein": "26g",
+        "carbs": "50g",
+        "fat": "23g"
+      }
+    },
+    {
+      "id": "garlic-butter-zucchini-mushroom-rice",
+      "title": "16-Minute Garlic Herb Mushroom & Zucchini Rice",
+      "description": "Savory browned mushrooms and tender zucchini tossed with garlic butter rice and cheese.",
+      "prepTime": "5 min",
+      "cookTime": "11 min",
+      "totalMinutes": 16,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "mushroom",
+        "zucchini",
+        "rice",
+        "butter",
+        "garlic",
+        "cheese"
+      ],
+      "pantry": [
+        "soy sauce or salt",
+        "black pepper",
+        "dried thyme"
+      ],
+      "steps": [
+        "Sear sliced mushrooms and half-moon zucchini in butter over medium-high heat for 6 minutes.",
+        "Add minced garlic and thyme for 1 minute, then stir in cooked rice for 3 minutes.",
+        "Finish with grated cheese and cracked black pepper."
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": "12g",
+        "carbs": "46g",
+        "fat": "16g"
+      }
     }
   ]
 }
