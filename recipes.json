@@ -1,0 +1,828 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "garlic-lemon-chicken-rice",
+      "title": "One-Pan Garlic Lemon Chicken & Rice",
+      "description": "Juicy seared chicken thighs or breast simmered with aromatic garlic, bright lemon, and tender rice in a single skillet.",
+      "prepTime": "10 min",
+      "cookTime": "25 min",
+      "totalMinutes": 35,
+      "servings": 4,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "rice",
+        "garlic",
+        "lemon",
+        "onion"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "water or broth"
+      ],
+      "steps": [
+        "Season diced chicken generously with salt and black pepper.",
+        "Heat 1 tablespoon olive oil in a large skillet over medium-high heat and sear chicken for 5 minutes until golden.",
+        "Add chopped onion and minced garlic; saute for 2 minutes until fragrant.",
+        "Stir in 1 cup uncooked rice and 2 cups water or broth. Bring to a boil, reduce heat to low, cover, and simmer 18 minutes.",
+        "Finish with fresh lemon juice and zest before serving."
+      ]
+    },
+    {
+      "id": "crispy-potato-egg-hash",
+      "title": "Crispy Skillet Potatoes & Fried Eggs",
+      "description": "Golden pan-fried potatoes and caramelized onions topped with runny eggs for a hearty, zero-waste meal any time of day.",
+      "prepTime": "8 min",
+      "cookTime": "18 min",
+      "totalMinutes": 26,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "potatoes",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil or butter",
+        "salt",
+        "black pepper",
+        "paprika"
+      ],
+      "steps": [
+        "Dice potatoes into small 1/2-inch cubes so they cook quickly and evenly.",
+        "Heat 2 tablespoons oil in a skillet over medium heat. Cook potatoes for 12 minutes, tossing occasionally until crisp.",
+        "Add sliced onion and garlic; cook 4 minutes more until softened.",
+        "Make 2 small wells in the hash, crack in the eggs, cover, and cook 3–4 minutes until whites are set."
+      ]
+    },
+    {
+      "id": "classic-garlic-tomato-pasta",
+      "title": "15-Minute Garlic Tomato Skillet Pasta",
+      "description": "A fast weeknight pasta coated in a glossy, garlicky fresh tomato sauce with pantry herbs.",
+      "prepTime": "5 min",
+      "cookTime": "14 min",
+      "totalMinutes": 19,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "pasta",
+        "tomato",
+        "garlic",
+        "onion",
+        "cheese"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried oregano or basil"
+      ],
+      "steps": [
+        "Boil pasta in salted water until al dente; reserve 1/2 cup pasta water before draining.",
+        "In a skillet, warm olive oil over medium heat and saute minced garlic and diced onion for 2 minutes.",
+        "Add chopped tomatoes, salt, pepper, and dried herbs; simmer 6 minutes until saucy.",
+        "Toss drained pasta into the sauce with a splash of pasta water and top with grated cheese."
+      ]
+    },
+    {
+      "id": "lemon-herb-tuna-salad",
+      "title": "Zesty Lemon Tuna & Mayo Melt or Salad",
+      "description": "Creamy, bright canned tuna salad with crisp onion and lemon—enjoy straight from the bowl or toasted on bread.",
+      "prepTime": "7 min",
+      "cookTime": "3 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "tuna",
+        "mayo",
+        "lemon",
+        "onion",
+        "bread"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "mustard (optional)"
+      ],
+      "steps": [
+        "Drain canned tuna well and place in a mixing bowl.",
+        "Stir in 2–3 tablespoons mayo, finely diced onion, fresh lemon juice, salt, and black pepper.",
+        "Serve immediately over greens or spoon onto toasted bread slices."
+      ]
+    },
+    {
+      "id": "golden-grilled-cheese",
+      "title": "Crisp Herb & Garlic Grilled Cheese",
+      "description": "Golden, crunchy buttered bread packed with gooey melted cheese—comfort food in under 10 minutes.",
+      "prepTime": "3 min",
+      "cookTime": "6 min",
+      "totalMinutes": 9,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "bread",
+        "cheese",
+        "butter",
+        "garlic"
+      ],
+      "pantry": [
+        "pinch of salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Butter the outer sides of two bread slices (rub lightly with a cut garlic clove if available).",
+        "Layer sliced or shredded cheese between the unbuttered sides.",
+        "Toast in a skillet over medium-low heat for 3 minutes per side until deeply golden and melted."
+      ]
+    },
+    {
+      "id": "savory-ground-beef-onion-skillet",
+      "title": "Savory Ground Beef & Caramelized Onion Rice Bowl",
+      "description": "Rich, seasoned ground beef browned with sweet onions and garlic, served over fluffy rice.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "onion",
+        "garlic",
+        "rice"
+      ],
+      "pantry": [
+        "soy sauce or Worcestershire",
+        "salt",
+        "black pepper",
+        "cooking oil"
+      ],
+      "steps": [
+        "Cook rice according to package instructions (or use leftover cooked rice).",
+        "Brown ground beef with sliced onion in a hot skillet for 7–8 minutes, breaking up crumbles.",
+        "Add minced garlic, 1 tablespoon soy sauce, salt, and pepper; cook 2 minutes more.",
+        "Spoon the savory beef mixture over warm rice and serve."
+      ]
+    },
+    {
+      "id": "spinach-cheese-egg-scramble",
+      "title": "High-Protein Spinach & Cheese Egg Scramble",
+      "description": "Fluffy protein-packed eggs folded with wilted spinach and melted cheese in just 10 minutes.",
+      "prepTime": "3 min",
+      "cookTime": "7 min",
+      "totalMinutes": 10,
+      "servings": 1,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "spinach",
+        "cheese",
+        "butter",
+        "garlic"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Whisk 3 eggs in a bowl with a pinch of salt and pepper.",
+        "Melt butter in a nonstick pan over medium heat and wilt a handful of spinach with garlic for 1–2 minutes.",
+        "Pour in eggs, gently fold with a spatula until soft curds form, and sprinkle cheese on top."
+      ]
+    },
+    {
+      "id": "egg-fried-rice",
+      "title": "15-Minute Zero-Waste Egg Fried Rice",
+      "description": "The ultimate fridge-cleaner: leftover rice tossed with scrambled eggs, garlic, and onion.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "rice",
+        "eggs",
+        "onion",
+        "garlic",
+        "spinach"
+      ],
+      "pantry": [
+        "soy sauce",
+        "cooking oil",
+        "black pepper"
+      ],
+      "steps": [
+        "Heat 1 tablespoon oil in a large skillet over high heat and scramble beaten eggs; transfer to a plate.",
+        "Saute diced onion and garlic in the same pan for 2 minutes.",
+        "Add cooked rice and toss for 4 minutes until hot. Stir in spinach, eggs, and 1–2 tablespoons soy sauce."
+      ]
+    },
+    {
+      "id": "creamy-tuna-pasta",
+      "title": "Lemon Garlic Tuna Pasta",
+      "description": "A pantry-staple Mediterranean pasta combining flaky tuna, garlic, lemon zest, and olive oil.",
+      "prepTime": "5 min",
+      "cookTime": "12 min",
+      "totalMinutes": 17,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "pasta",
+        "tuna",
+        "garlic",
+        "lemon",
+        "spinach"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "chili flakes (optional)"
+      ],
+      "steps": [
+        "Cook pasta in salted water until al dente; save 1/3 cup cooking water.",
+        "Warm olive oil in a skillet, add sliced garlic for 1 minute, then toss in drained tuna and spinach.",
+        "Add pasta, lemon juice, and reserved pasta water; toss until silky and season to taste."
+      ]
+    },
+    {
+      "id": "tuscan-white-bean-tomato-stew",
+      "title": "20-Minute Tuscan Bean & Spinach Stew",
+      "description": "Warming, fiber-rich beans simmered with tomatoes, garlic, and wilted spinach—perfect with crusty bread.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "beans",
+        "tomato",
+        "spinach",
+        "garlic",
+        "onion",
+        "bread"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried thyme or oregano"
+      ],
+      "steps": [
+        "Saute diced onion and garlic in olive oil for 3 minutes.",
+        "Add chopped tomatoes, drained canned beans, and herbs; simmer 10 minutes, mashing a few beans to thicken.",
+        "Stir in spinach until wilted and serve hot with toasted bread."
+      ]
+    },
+    {
+      "id": "cheesy-chicken-quesadilla",
+      "title": "Crispy Chicken & Cheese Folded Tortilla",
+      "description": "Melted cheese and seasoned chicken crisped in a dry skillet for a fast lunch or dinner.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "cheese",
+        "tortilla",
+        "onion",
+        "beans"
+      ],
+      "pantry": [
+        "cooking oil",
+        "salt",
+        "cumin or paprika"
+      ],
+      "steps": [
+        "Cook bite-sized chicken pieces with salt and spices for 6 minutes until cooked through.",
+        "Lay a tortilla in a warm skillet, top half with cheese, chicken, onion, and beans, then fold.",
+        "Cook 2 minutes per side until crisp and cheese is melted."
+      ]
+    },
+    {
+      "id": "garlic-butter-chicken-pasta",
+      "title": "Garlic Butter Chicken & Spinach Pasta",
+      "description": "Tender pan-seared chicken tossed with pasta, garlic butter, and melted cheese.",
+      "prepTime": "8 min",
+      "cookTime": "16 min",
+      "totalMinutes": 24,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "pasta",
+        "butter",
+        "garlic",
+        "cheese",
+        "spinach"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "pasta water"
+      ],
+      "steps": [
+        "Boil pasta in salted water and reserve 1/2 cup pasta water.",
+        "Season and sear diced chicken in butter until cooked through (6 minutes).",
+        "Add garlic and spinach for 1 minute, then toss in pasta, cheese, and a splash of pasta water."
+      ]
+    },
+    {
+      "id": "spanish-potato-omelette",
+      "title": "Simple Potato & Onion Frittata",
+      "description": "A hearty, sliceable egg and potato skillet dinner inspired by classic Spanish tortilla.",
+      "prepTime": "8 min",
+      "cookTime": "16 min",
+      "totalMinutes": 24,
+      "servings": 3,
+      "difficulty": "Medium",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "potatoes",
+        "onion",
+        "cheese"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Thinly slice potatoes and onion; cook gently in olive oil for 10–12 minutes until tender.",
+        "Whisk 5 eggs with salt and pepper, pour over the potatoes, and sprinkle cheese on top.",
+        "Cook on low heat for 5–6 minutes until set, then slice into wedges."
+      ]
+    },
+    {
+      "id": "cheesy-tuna-melt",
+      "title": "Open-Faced Cheesy Tuna Melt",
+      "description": "Savory tuna mayo piled onto toasted bread and topped with bubbling melted cheese.",
+      "prepTime": "5 min",
+      "cookTime": "5 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "tuna",
+        "mayo",
+        "bread",
+        "cheese",
+        "tomato"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Mix drained tuna with mayo, salt, and pepper.",
+        "Toast bread slices, spread tuna mixture on top, add a tomato slice and cheese.",
+        "Broil or cover in a skillet for 2–3 minutes until cheese melts."
+      ]
+    },
+    {
+      "id": "beef-bean-chili-skillet",
+      "title": "Quick 20-Minute Beef & Bean Skillet Chili",
+      "description": "Thick, smoky ground beef and beans simmered with tomatoes and onions.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "beans",
+        "tomato",
+        "onion",
+        "garlic",
+        "cheese"
+      ],
+      "pantry": [
+        "chili powder",
+        "cumin",
+        "salt",
+        "cooking oil"
+      ],
+      "steps": [
+        "Brown ground beef with diced onion and garlic in a deep skillet for 6 minutes.",
+        "Stir in chili powder, cumin, chopped tomatoes, and drained beans.",
+        "Simmer 10 minutes until thickened and top with shredded cheese."
+      ]
+    },
+    {
+      "id": "lemon-garlic-roast-potatoes",
+      "title": "Crispy Lemon Garlic Skillet Potatoes",
+      "description": "Golden, crispy-edged potatoes infused with garlic and bright lemon juice.",
+      "prepTime": "6 min",
+      "cookTime": "18 min",
+      "totalMinutes": 24,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "potatoes",
+        "garlic",
+        "lemon",
+        "butter"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried rosemary"
+      ],
+      "steps": [
+        "Cut potatoes into small bite-sized chunks and pat dry.",
+        "Crisp in oil and butter over medium heat for 15 minutes, turning occasionally.",
+        "Toss with minced garlic, rosemary, and fresh lemon juice for the final 2 minutes."
+      ]
+    },
+    {
+      "id": "tomato-egg-stir-fry",
+      "title": "Classic 10-Minute Tomato & Egg Stir-Fry",
+      "description": "Silky scrambled eggs folded into sweet-savory sauteed tomatoes—delicious over rice.",
+      "prepTime": "4 min",
+      "cookTime": "6 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "tomato",
+        "garlic",
+        "rice"
+      ],
+      "pantry": [
+        "cooking oil",
+        "salt",
+        "pinch of sugar",
+        "soy sauce"
+      ],
+      "steps": [
+        "Soft-scramble beaten eggs in a hot oiled pan for 1 minute and set aside.",
+        "Stir-fry wedged tomatoes and garlic for 3 minutes with a pinch of salt and sugar.",
+        "Return eggs to the pan, fold gently, and serve warm over steamed rice."
+      ]
+    },
+    {
+      "id": "cheesy-garlic-bread-toast",
+      "title": "5-Minute Crispy Cheesy Garlic Bread",
+      "description": "Warm, bubbly garlic cheese toast made from leftover bread slices.",
+      "prepTime": "2 min",
+      "cookTime": "4 min",
+      "totalMinutes": 6,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "bread",
+        "cheese",
+        "butter",
+        "garlic"
+      ],
+      "pantry": [
+        "dried parsley or oregano",
+        "pinch of salt"
+      ],
+      "steps": [
+        "Mix softened butter with finely minced garlic and dried herbs.",
+        "Spread on bread slices, top with grated cheese, and broil or pan-toast 3–4 minutes until bubbly."
+      ]
+    },
+    {
+      "id": "creamy-mushroom-garlic-pasta",
+      "title": "Creamy Garlic Mushroom & Spinach Pasta",
+      "description": "Earthy browned mushrooms and garlic tossed with pasta and melted cheese.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "pasta",
+        "mushroom",
+        "garlic",
+        "butter",
+        "cheese",
+        "spinach"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "pasta water"
+      ],
+      "steps": [
+        "Cook pasta in salted water and reserve 1/2 cup cooking water.",
+        "Brown sliced mushrooms in butter over medium-high heat for 5 minutes; add garlic and spinach.",
+        "Toss pasta with mushrooms, grated cheese, and a splash of pasta water until glossy."
+      ]
+    },
+    {
+      "id": "chicken-bean-rice-bowl",
+      "title": "Zesty Chicken, Black Bean & Rice Bowl",
+      "description": "A filling, high-protein burrito-style bowl using pantry beans, rice, and seasoned chicken.",
+      "prepTime": "6 min",
+      "cookTime": "14 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "beans",
+        "rice",
+        "lemon",
+        "cheese",
+        "tomato"
+      ],
+      "pantry": [
+        "olive oil",
+        "cumin",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Season and cook diced chicken in a skillet for 6–7 minutes.",
+        "Warm drained beans alongside the chicken with a squeeze of lemon.",
+        "Assemble bowls with cooked rice, chicken, beans, diced tomato, and cheese."
+      ]
+    },
+    {
+      "id": "baked-potato-tuna-mayo",
+      "title": "Loaded Tuna Mayo & Cheese Stuffed Potato",
+      "description": "Fluffy potato topped with creamy tuna mayo and melted cheese for a comforting budget meal.",
+      "prepTime": "5 min",
+      "cookTime": "12 min",
+      "totalMinutes": 17,
+      "servings": 1,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "potatoes",
+        "tuna",
+        "mayo",
+        "cheese",
+        "onion"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "butter (optional)"
+      ],
+      "steps": [
+        "Prick a whole potato with a fork and microwave 8–10 minutes (turning halfway) until tender.",
+        "Mix drained tuna with mayo, finely chopped onion, salt, and pepper.",
+        "Split the hot potato, fluff with a fork, top with cheese and tuna salad."
+      ]
+    },
+    {
+      "id": "broccoli-cheese-rice-skillet",
+      "title": "20-Minute Cheesy Broccoli & Rice Skillet",
+      "description": "Cozy one-pot rice with tender broccoli florets and a quick melted cheese finish.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": false,
+      "ingredients": [
+        "rice",
+        "broccoli",
+        "cheese",
+        "garlic",
+        "butter"
+      ],
+      "pantry": [
+        "water or broth",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Melt butter in a saucepan, saute garlic 1 minute, then add rice and broth; simmer covered 12 minutes.",
+        "Stir in small broccoli florets for the last 4 minutes until bright green and tender.",
+        "Remove from heat and fold in shredded cheese until creamy."
+      ]
+    },
+    {
+      "id": "garlic-beef-pasta-skillet",
+      "title": "Hearty Ground Beef & Tomato Pasta",
+      "description": "A fast, family-friendly meat sauce made from ground beef, onions, garlic, and tomatoes.",
+      "prepTime": "5 min",
+      "cookTime": "15 min",
+      "totalMinutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "beef",
+        "pasta",
+        "tomato",
+        "onion",
+        "garlic",
+        "cheese"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper",
+        "dried basil"
+      ],
+      "steps": [
+        "Boil pasta in salted water until al dente.",
+        "Brown ground beef with onion and garlic in a skillet; drain excess fat.",
+        "Add chopped tomatoes and dried basil, simmer 6 minutes, then toss with pasta and cheese."
+      ]
+    },
+    {
+      "id": "savory-oat-egg-bowl",
+      "title": "Savory Garlic Oats with Fried Egg & Cheese",
+      "description": "A surprisingly delicious 10-minute savory bowl turning rolled oats into a risotto-style meal.",
+      "prepTime": "2 min",
+      "cookTime": "8 min",
+      "totalMinutes": 10,
+      "servings": 1,
+      "difficulty": "Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "oats",
+        "eggs",
+        "cheese",
+        "garlic",
+        "spinach"
+      ],
+      "pantry": [
+        "water or broth",
+        "salt",
+        "black pepper",
+        "butter"
+      ],
+      "steps": [
+        "Simmer 1/2 cup rolled oats in 1 cup water or broth with a pinch of salt for 5 minutes.",
+        "Stir in grated cheese and a handful of spinach until wilted.",
+        "Top with a fried or soft-boiled egg and black pepper."
+      ]
+    },
+    {
+      "id": "crispy-bean-cheese-quesadilla",
+      "title": "10-Minute Crispy Bean & Cheese Quesadilla",
+      "description": "Crunchy pan-toasted tortillas filled with mashed beans, melted cheese, and onion.",
+      "prepTime": "4 min",
+      "cookTime": "6 min",
+      "totalMinutes": 10,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "beans",
+        "cheese",
+        "tortilla",
+        "onion",
+        "garlic"
+      ],
+      "pantry": [
+        "cooking oil",
+        "cumin",
+        "salt"
+      ],
+      "steps": [
+        "Lightly mash drained beans with a fork, garlic, cumin, and salt.",
+        "Spread onto a tortilla with shredded cheese and diced onion, then fold.",
+        "Toast in a lightly oiled skillet 2–3 minutes per side until crisp."
+      ]
+    },
+    {
+      "id": "lemon-butter-chicken-potatoes",
+      "title": "Pan-Seared Chicken with Lemon Butter Potatoes",
+      "description": "Juicy chicken breast and tender diced potatoes cooked together in lemon garlic butter.",
+      "prepTime": "8 min",
+      "cookTime": "20 min",
+      "totalMinutes": 28,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "potatoes",
+        "butter",
+        "lemon",
+        "garlic"
+      ],
+      "pantry": [
+        "olive oil",
+        "salt",
+        "black pepper"
+      ],
+      "steps": [
+        "Cook small diced potatoes in olive oil for 10 minutes until golden.",
+        "Push potatoes aside, add seasoned chicken strips, and cook 6–7 minutes.",
+        "Finish with butter, minced garlic, and fresh lemon juice."
+      ]
+    },
+    {
+      "id": "egg-mayo-salad-sandwich",
+      "title": "Classic Creamy Egg & Mayo Sandwich",
+      "description": "Hard-boiled eggs mashed with mayo and crisp onion on soft or toasted bread.",
+      "prepTime": "5 min",
+      "cookTime": "10 min",
+      "totalMinutes": 15,
+      "servings": 2,
+      "difficulty": "Very Easy",
+      "isVegetarian": true,
+      "isHighProtein": true,
+      "ingredients": [
+        "eggs",
+        "mayo",
+        "bread",
+        "onion",
+        "spinach"
+      ],
+      "pantry": [
+        "salt",
+        "black pepper",
+        "mustard (optional)"
+      ],
+      "steps": [
+        "Boil eggs for 9 minutes, cool in cold water, peel, and chop.",
+        "Mash with mayo, finely minced onion, salt, and black pepper.",
+        "Spread onto bread with a few spinach leaves."
+      ]
+    },
+    {
+      "id": "garlic-carrot-chicken-stir-fry",
+      "title": "18-Minute Chicken, Carrot & Broccoli Stir-Fry",
+      "description": "Crisp-tender veggies and golden chicken tossed in a fast garlic soy glaze over rice.",
+      "prepTime": "6 min",
+      "cookTime": "12 min",
+      "totalMinutes": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "isVegetarian": false,
+      "isHighProtein": true,
+      "ingredients": [
+        "chicken",
+        "carrot",
+        "broccoli",
+        "garlic",
+        "rice"
+      ],
+      "pantry": [
+        "soy sauce",
+        "cooking oil",
+        "black pepper"
+      ],
+      "steps": [
+        "Slice chicken and carrots thinly so they cook rapidly.",
+        "Stir-fry chicken in hot oil for 5 minutes; add carrots, broccoli, and garlic for 5 minutes.",
+        "Toss with 2 tablespoons soy sauce and serve over cooked rice."
+      ]
+    }
+  ]
+}
